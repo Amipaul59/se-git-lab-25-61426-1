@@ -1,0 +1,15 @@
+Card ID: T-02
+
+Title: Record Item Handovers
+
+User Story:
+
+As a Security Personnel member,
+I want to record the handover of an item to its owner,
+So that I can ensure belongings are returned to their rightful owners.
+
+Acceptance Criteria:
+
+1. System saves the handover date.
+2. System saves the item details.
+3. System saves receiver information after confirmation.
