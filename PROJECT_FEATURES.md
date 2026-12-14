@@ -8,3 +8,15 @@
 
 \- Displays an error message for invalid credentials.
 
+
+
+\## T-02: Record Item Handovers
+
+
+
+\- Records the handover of items to their rightful owners.
+
+\- Saves the handover date and item details.
+
+\- Stores receiver information after confirmation.
+
